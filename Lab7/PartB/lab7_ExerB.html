@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KampusFit Club Membership Page</title>
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="lab7_ExerB.css">
+</head>
+<body>
+
+    <!-- Fixed Vertical Side Navigation -->
+    <nav class="sidenav">
+        <a href="#about">About</a>
+        <a href="#coach">Coach</a>
+        <a href="#join">Join</a>
+    </nav>
+
+    <!-- Main Content Area (offset from side navigation) -->
+    <div class="main-content">
+
+        <!-- 1. Transparent Image Text Banner -->
+        <header class="banner">
+            <img src="fit_banner.jpg" alt="KampusFit students exercising together">
+            <div class="banner-overlay">
+                <h1>KampusFit Club</h1>
+                <p>Stronger Every Day, Together on Campus</p>
+            </div>
+        </header>
+
+        <!-- About Section -->
+        <section id="about" class="section-box">
+            <h2>About KampusFit</h2>
+            <p>
+                KampusFit is the official student fitness and wellness club dedicated to helping university students stay active, healthy, and energized. Whether you are a beginner or an athlete, we offer weekly group workouts, jogging sessions, and strength training tailored to student schedules.
+            </p>
+        </section>
+
+        <!-- 3. Coach Profile Card Section -->
+        <section id="coach" class="section-box">
+            <h2>Meet Our Head Coach</h2>
+            <div class="profile-card">
+    <img src="coach.jpg" alt="Coach Wan Afiq Naufal" class="profile-img">
+    <h3>Coach Wan Afiq Naufal</h3>
+    <p class="coach-title">Certified Strength &amp; Conditioning Coach</p>
+    <p class="coach-desc">
+        With over 6 years of experience training university athletes, Coach Wan Afiq Naufal specializes in functional fitness, bodyweight conditioning, and injury prevention.
+    </p>
+        <div class="social-links">
+    <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://tiktok.com" target="_blank" rel="noopener">TikTok</a>
+    <a href="https://youtube.com" target="_blank" rel="noopener">YouTube</a>
+        </div>
+        <button type="button" id="contactBtn" class="contact-btn">Contact</button>
+        </div>
+        </section>
+
+        <!-- 4 & 5. Form on Image with Dynamic Progress Bar -->
+        <section id="join" class="section-box">
+            <h2>Join KampusFit Today</h2>
+            <div class="form-bg-container">
+                <div class="form-wrapper">
+                    <!-- Progress Bar above the form -->
+                    <div class="progress-wrapper">
+                        <div class="progress-container">
+                            <div class="progress-bar" id="formProgress">0%</div>
+                        </div>
+                        <p id="progressStatus">Fill in all 4 fields to complete registration.</p>
+                    </div>
+
+                    <!-- Membership Sign-up Form -->
+                    <form id="membershipForm">
+                        <label for="fullName">Full Name:</label>
+                        <input type="text" id="fullName" name="fullName" class="form-field" placeholder="Enter your full name" required>
+
+                        <label for="email">Email Address:</label>
+                        <input type="email" id="email" name="email" class="form-field" placeholder="Enter your student email" required>
+
+                        <label for="phone">Phone Number:</label>
+                        <input type="tel" id="phone" name="phone" class="form-field" placeholder="e.g. 012-3456789" required>
+
+                        <label for="activity">Preferred Activity:</label>
+                        <select id="activity" name="activity" class="form-field" required>
+                            <option value="">-- Select an Activity --</option>
+                            <option value="Cardio & Running">Cardio &amp; Running</option>
+                            <option value="Strength Training">Strength Training</option>
+                            <option value="Zumba & Aerobics">Zumba &amp; Aerobics</option>
+                            <option value="Yoga & Mobility">Yoga &amp; Mobility</option>
+                        </select>
+
+                        <button type="submit" class="submit-btn">Join Club</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Link to external JavaScript file -->
+    <script src="lab7_ExerB.js"></script>
+</body>
+</html>
