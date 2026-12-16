@@ -1,0 +1,136 @@
+/* =========================================================
+   Theme Customization & Bootstrap Variable Overrides
+   ========================================================= */
+:root {
+    --bs-primary: #0E7490;
+    --bs-primary-rgb: 14, 116, 144;
+    --bs-body-font-family: 'Plus Jakarta Sans', sans-serif;
+    --bs-body-color: #22333B;
+    --brand-dark: #0B3C49;
+    --brand-sand: #FDF6E7;
+    --brand-accent: #F2B544;
+}
+
+/* Smooth scrolling across page sections */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 70px;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+/* Heading typography using Google Font */
+h1, h2, h3, .section-heading, .hero-title {
+    font-family: 'Playfair Display', serif;
+    color: var(--brand-dark);
+}
+
+/* Custom Branded Button Class */
+.btn-brand-accent {
+    background-color: var(--brand-accent);
+    border-color: var(--brand-accent);
+    color: var(--brand-dark);
+}
+
+.btn-brand-accent:hover,
+.btn-brand-accent:focus {
+    background-color: #e0a332;
+    border-color: #e0a332;
+    color: var(--brand-dark);
+}
+
+/* Sticky Navigation Bar Styling */
+.brand-navbar {
+    background-color: var(--bs-primary);
+}
+
+.brand-navbar .nav-link {
+    color: rgba(255, 255, 255, 0.85);
+    font-weight: 600;
+    padding-bottom: 6px;
+    border-bottom: 2px solid transparent;
+    transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.brand-navbar .nav-link:hover,
+.brand-navbar .nav-link.active {
+    color: var(--brand-accent);
+    border-bottom-color: var(--brand-accent);
+}
+
+/* Hero Carousel Slides */
+.hero-slide {
+    min-height: 460px;
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-slide-1 {
+    background-image: linear-gradient(135deg, #0E7490 0%, #0B3C49 100%);
+}
+
+.hero-slide-2 {
+    background-image: linear-gradient(135deg, #0B3C49 0%, #155E75 100%);
+}
+
+.hero-slide-3 {
+    background-image: linear-gradient(135deg, #164E63 0%, #0E7490 100%);
+}
+
+.hero-title {
+    color: #ffffff;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
+}
+
+/* Section Divider Accent Underline */
+.accent-bar {
+    width: 55px;
+    height: 3px;
+    background-color: var(--brand-accent);
+}
+
+/* Sand Background Section */
+.bg-brand-sand {
+    background-color: var(--brand-sand);
+}
+
+/* Room Cards & Gradients */
+.room-card {
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #e5e7eb;
+}
+
+.featured-room {
+    border: 2px solid var(--bs-primary);
+}
+
+.room-img {
+    height: 170px;
+    background-size: cover;
+    background-position: center;
+}
+
+.room-grad-1 {
+    background-image: linear-gradient(135deg, #67B7D1 0%, #0E7490 100%);
+}
+
+.room-grad-2 {
+    background-image: linear-gradient(135deg, #F2B544 0%, #0E7490 100%);
+}
+
+.room-grad-3 {
+    background-image: linear-gradient(135deg, #A5D8E6 0%, #1E4E5F 100%);
+}
+
+.badge-popular {
+    background-color: var(--brand-accent);
+    color: var(--brand-dark);
+}
+
+/* Footer Styling */
+.brand-footer {
+    background-color: var(--brand-dark);
+}
