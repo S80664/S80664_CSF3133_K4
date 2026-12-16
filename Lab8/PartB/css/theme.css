@@ -1,0 +1,151 @@
+/* =========================================================
+   1. Root Variables & Theme Palette (TechZone Purple & Gold)
+   ========================================================= */
+:root {
+    --tz-primary: #5B21B6;
+    --tz-primary-dark: #2E1065;
+    --tz-accent: #FBBF24;
+    --tz-accent-hover: #F59E0B;
+    --tz-light-bg: #F5F3FF;
+    --tz-dark: #1E1B4B;
+    --bs-primary: #5B21B6;
+    --bs-body-font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+}
+
+/* =========================================================
+   2. Base Typography & Headings (Two Google Fonts + line-height)
+   ========================================================= */
+body {
+    font-family: var(--bs-body-font-family);
+    color: #1F2937;
+    background-color: #FFFFFF;
+}
+
+h1, h2, h3, h4, .navbar-brand {
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+p {
+    line-height: 1.6;
+}
+
+/* =========================================================
+   3. Navigation Bar & Active Link Styling
+   ========================================================= */
+.tz-navbar {
+    background-color: var(--tz-primary);
+}
+
+.navbar-brand {
+    font-size: 1.4rem;
+    text-align: center;
+}
+
+.tz-navbar .nav-link {
+    color: rgba(255, 255, 255, 0.85);
+    font-weight: 500;
+    padding-bottom: 0.35rem;
+}
+
+.tz-navbar .nav-link:hover {
+    color: #FFFFFF;
+}
+
+.tz-navbar .nav-link.active {
+    color: var(--tz-accent) !important;
+    font-weight: 700;
+    border-bottom: 2px solid var(--tz-accent);
+}
+
+/* =========================================================
+   4. Buttons (Theme Accent Gold)
+   ========================================================= */
+.btn-tz-accent {
+    background-color: var(--tz-accent);
+    color: #1E1B4B;
+    border: none;
+    font-weight: 700;
+}
+
+.btn-tz-accent:hover,
+.btn-tz-accent:focus {
+    background-color: var(--tz-accent-hover);
+    color: #1E1B4B;
+}
+
+/* =========================================================
+   5. Hero Header Section (background-size: cover)
+   ========================================================= */
+.tz-hero {
+    background: linear-gradient(135deg, #1E1B4B 0%, #3B0764 55%, #5B21B6 100%);
+    background-size: cover;
+    background-position: center;
+    color: #FFFFFF;
+}
+
+.hero-showcase-box {
+    background-color: #1E1B4B;
+    border-radius: 1rem;
+    padding: 2rem;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* =========================================================
+   6. Section Headings & Product Cards
+   ========================================================= */
+.section-title {
+    color: var(--tz-dark);
+    font-weight: 700;
+    display: inline-block;
+    border-bottom: 3px solid var(--tz-accent);
+    padding-bottom: 0.35rem;
+}
+
+.card {
+    margin-bottom: 20px;
+    border-radius: 10px;
+    border: 1px solid #E5E7EB;
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.product-cover {
+    height: 165px;
+    width: 100%;
+}
+
+.cover-mouse {
+    background: linear-gradient(135deg, #A78BFA 0%, #6D28D9 100%);
+}
+
+.cover-hub {
+    background: linear-gradient(135deg, #F59E0B 0%, #7C3AED 100%);
+}
+
+.cover-stand {
+    background: linear-gradient(135deg, #93C5FD 0%, #1E1B4B 100%);
+}
+
+.product-price {
+    color: var(--tz-primary);
+    font-weight: 700;
+}
+
+/* =========================================================
+   7. Contact Section & Footer
+   ========================================================= */
+.contact-section {
+    background-color: var(--tz-light-bg);
+}
+
+footer {
+    background-color: var(--tz-dark);
+    color: #FFFFFF;
+    text-align: center;
+    padding: 20px;
+}
